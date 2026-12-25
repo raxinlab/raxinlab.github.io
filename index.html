@@ -1,143 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="hiAFem7E-ppshdY9R4TzsI5AkyA-Cch2F_ZbCrzQ0f0" />
-    <title>RaxDotPy - Entry-Level Software Developer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
-</head>
-        <!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RaxLab.Tech · Raymond Paradell</title>
+<meta name="description" content="Raymond Paradell, desarrollador de software en Santo Domingo. Conoce mi trabajo en RaxLab.Tech.">
+<meta name="author" content="Raymond Bernardo Paradell Martínez">
+<meta name="theme-color" content="#FFD66B">
+<meta name="google-site-verification" content="hiAFem7E-ppshdY9R4TzsI5AkyA-Cch2F_ZbCrzQ0f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234A2596'/%3E%3Crect x='8' y='8' width='16' height='16' rx='3' fill='%23FFD66B'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Archivo;font-weight:900;font-display:swap;src:url(assets/archivo-900-latin.woff2) format("woff2")}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:32px 28px 44px;background:#FFD66B;color:#fff;font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{width:100%;max-width:680px;padding:clamp(32px,8vw,64px);background:#4A2596;border-radius:20px;box-shadow:14px 14px 0 #1D1033}
+h1{margin:0 0 16px;font:900 clamp(34px,9vw,68px)/1 Archivo,"Arial Black",system-ui,sans-serif;letter-spacing:-.03em}
+.quien{margin:0 0 12px;color:#FFD66B;font-weight:600}
+.texto{margin:0 0 32px;color:#E9E0FA}
+a{display:inline-flex;align-items:center;min-height:52px;padding:12px 28px;border-radius:12px;background:#FFD66B;color:#1D1033;font-weight:700;text-decoration:none}
+a:hover{background:#fff}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:480px){main{box-shadow:8px 8px 0 #1D1033}}
+</style>
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2K8ZSFC3KR"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-2K8ZSFC3KR');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-2K8ZSFC3KR');
 </script>
+</head>
 <body>
-
-    <!-- ========== NAVIGATION ========== -->
-    <nav id="navbar">
-        <div class="nav-logo">RaxDotPy</div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#about-me">About Me</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <main>
-
-        <!-- ========== HOME / HERO ==========
-             id="home" matches href="#home" in the nav
-        -->
-        <section id="home">
-            <h1>Hi, I'm <span class="highlight">RaxDotPy</span></h1>
-            <p class="tagline">Entry-level Software Developer, specializing in Python, JavaScript and WebDevelopment.</p>
-            <a href="#projects" class="btn">See My Work</a>
-        </section>
-
-        <!-- ========== SKILLS ==========
-             List the technologies and tools you know.
-        -->
-        <section id="skills">
-            <h2>Skills</h2>
-            <div class="about-content">
-                <p>Here are the technologies I work with:</p>
-                <ul class="skills-list">
-                    <li>Python</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>Git & GitHub</li>
-                    <li>SQL</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- ========== PROJECTS ==========
-             Each card is one project. Add as many as you need.
-        -->
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="projects-grid">
-
-                <div class="card">
-                    <h3>Project One</h3>
-                    <p>A short description of what this project does and what technologies you used.</p>
-                    <a href="#" class="btn btn-small">View →</a>
-                </div>
-
-                <div class="card">
-                    <h3>Project Two</h3>
-                    <p>A short description of what this project does and what technologies you used.</p>
-                    <a href="#" class="btn btn-small">View →</a>
-                </div>
-
-                <div class="card">
-                    <h3>Project Three</h3>
-                    <p>A short description of what this project does and what technologies you used.</p>
-                    <a href="#" class="btn btn-small">View →</a>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ========== ABOUT ME ==========
-             A short bio. Keep it personal and genuine.
-        -->
-        <section id="about-me">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <p>
-                    Hi! I'm RaxDotPy, a junior software developer passionate about
-                    building useful things with Python and the web. I'm always learning
-                    and looking for new challenges.
-                </p>
-                <p>
-                    When I'm not coding, you can find me Making videos.
-                </p>
-            </div>
-        </section>
-
-        <!-- ========== CONTACT ==========
-             A simple form so visitors can reach you.
-        -->
-        <section id="contact">
-            <h2>Get In Touch</h2>
-            <p>Have a project in mind? I'd love to hear from you.</p>
-
-            <form id="contact-form">
-                <div class="form-group">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" placeholder="Your name" required />
-                </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" placeholder="your@email.com" required />
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" rows="5" placeholder="Your message..." required></textarea>
-                </div>
-                <button type="submit" class="btn">Send Message</button>
-            </form>
-        </section>
-
-    </main>
-
-    <!-- ========== FOOTER ========== -->
-    <footer>
-        <p>Built with HTML, CSS & JS · RaxDotPy · 2026</p>
-    </footer>
-
-    <!-- <script src="script.js"></script> -->
-
+<main>
+<p class="quien">Raymond Paradell · Santo Domingo, RD</p>
+<h1>RaxLab.Tech</h1>
+<p class="texto">Desarrollo de software. Mis proyectos y mi forma de trabajar están en mi sitio principal.</p>
+<a href="https://raxlab.tech">Ir a RaxLab.Tech</a>
+</main>
 </body>
 </html>
