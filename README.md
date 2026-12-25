@@ -9,4 +9,7 @@ Es una sola página en HTML y CSS, sin dependencias ni pasos de compilación. Á
 
 ## Licencia
 
-Código abierto con licencia [MIT](LICENSE): puedes usarlo, copiarlo y modificarlo. La tipografía Archivo usa la [SIL Open Font License](assets/Archivo-OFL.txt).
+Código abierto con licencia [MIT](LICENSE): puedes usarlo, copiarlo y modificarlo.
+
+La licencia cubre **solo los archivos de este repositorio**. No incluye el nombre RaxLab.Tech, su logo, el sitio raxlab.tech ni mis otros proyectos, que tienen sus propias condiciones.
+La tipografía Archivo usa la [SIL Open Font License](assets/Archivo-OFL.txt).
